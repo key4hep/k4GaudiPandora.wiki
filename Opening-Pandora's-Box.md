@@ -26,7 +26,7 @@ It's broadly organized along the lines of
    - `cd LCContent`
    - `git checkout tags/v03-01-06` (or whichever version you'd like)
    - You'll need to point LCContent to the running version of PandoraPFA
-     * In **_CMakeLists.txt_**, add `set(CMAKE_MODULE_PATH "/opt/spack/opt/spack/linux-almalinux9-x86_64/gcc-11.3.1/pandorapfa-4.8.1-lnq2xrwhmmjsd4hpwetkwsf55rjwbu53/cmakemodules")`  above `include(PandoraCMakeSettings)`
+     * In **_CMakeLists.txt_**, add `set(CMAKE_MODULE_PATH "/opt/spack/opt/spack/linux-almalinux9-x86_64/gcc-11.3.1/pandorapfa-4.8.1-lnq2xrwhmmjsd4hpwetkwsf55rjwbu53/cmakemodules")`  above `include(PandoraCMakeSettings)`(you may have to find the path to pandorapfa/cmakemodules in your environment)
    - You'll need to edit where `MacroCheckPackageLibs` and `MacroCheckPackageVersion` are found
      * In **_cmake/LCContentConfig.cmake.in_** and **_cmake/LCPandoraContentConfig.cmake.in_**, change `INCLUDE( "@PANDORA_CMAKE_MODULES_PATH@/MacroCheckPackageLibs.cmake" )` to 'INCLUDE( "MacroCheckPackageLibs" )'
      * In **_cmake/LCContentConfigVersion.cmake.in_** and **_cmake/LCPandoraContentConfigVersion.cmake.in_**, change `INCLUDE( "@PANDORA_CMAKE_MODULES_PATH@/MacroCheckPackageLibs.cmake" )` to `INCLUDE( "MacroCheckPackageLibs" )`
