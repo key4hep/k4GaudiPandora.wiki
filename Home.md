@@ -2,6 +2,7 @@
 
 This is a wiki dedicated to (re-)building expertise with PandoraPFA to do particle flow reconstruction.
 
+## Wiki organization
 
 It's broadly organized along the lines of
 - [ ] An overview of how Pandora works 
